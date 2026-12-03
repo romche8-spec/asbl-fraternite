@@ -500,8 +500,8 @@
             font-size: 0.95rem;
         }
 
-        .form-group input, 
-        .form-group select, 
+        .form-group input,
+        .form-group select,
         .form-group textarea {
             width: 100%;
             padding: 14px;
@@ -513,7 +513,7 @@
             transition: all 0.3s;
         }
 
-        .form-group input::placeholder, 
+        .form-group input::placeholder,
         .form-group textarea::placeholder {
             color: rgba(255,255,255,0.5);
         }
@@ -522,8 +522,8 @@
             color: var(--text-dark);
         }
 
-        .form-group input:focus, 
-        .form-group select:focus, 
+        .form-group input:focus,
+        .form-group select:focus,
         .form-group textarea:focus {
             outline: none;
             border-color: var(--accent-gold);
@@ -640,7 +640,14 @@
         <p data-i18n="festival_booking">Stands disponibles — réservation obligatoire. Renseignements et réservations :</p>
         <p style="margin:16px 0"><a href="https://wa.me/243896689871" target="_blank" rel="noopener noreferrer">+243 896 689 871</a> · <a href="https://wa.me/243999151668" target="_blank" rel="noopener noreferrer">+243 999 151 668</a></p>
         <p><a href="festival-kata-fumbwa.jpg" target="_blank" rel="noopener noreferrer" data-i18n="festival_poster">Voir l’affiche en grand</a></p>
-    </section>
+
+        <p><a href="festival.html" data-i18n="festival_details">Découvrir le festival et partager l’annonce</a></p>
+        <div class="share-tools" data-share="festival">
+            <button type="button" onclick="shareSection('festival')" data-i18n="share_other">Partager…</button>
+            <button type="button" onclick="copySection('festival')" data-i18n="share_copy">Copier le lien</button>
+        </div>
+        <p id="share-status-festival" class="share-status" role="status" aria-live="polite"></p>
+</section>
 
     <section id="about">
         <h2 class="section-title" data-i18n="about_title">Qui sommes-nous ?</h2>
@@ -648,7 +655,7 @@
             <div class="about-text">
                 <p data-i18n="about_p1">Bienvenue sur la page officielle de l'ASBL Fraternité Mont-Amba Bomoko, une organisation à but non lucratif ancrée au cœur du district de Mont-Amba à Kinshasa.</p>
                 <p data-i18n="about_p2">Animés par des valeurs d’unité, de solidarité et de progrès collectif, nous mobilisons les forces vives de nos communes pour bâtir un cadre de vie plus propre, plus juste et plus dynamique.</p>
-                
+
                 <div class="president-quote">
                     <i class="fas fa-quote-left"></i>
                     <p data-i18n="president_msg">Chers membres et sympathisants, notre district de Mont-Amba possède un potentiel immense. Notre mission est de transformer ce potentiel en actions concrètes au service de tous. Nous nous engageons à promouvoir la solidarité, à accompagner les jeunes et à assainir notre environnement. Engagez-vous à nos côtés dans cette noble cause afin de bâtir ensemble un avenir meilleur.</p>
@@ -665,7 +672,7 @@
     <section id="mission" style="background-color: white;">
         <h2 class="section-title" data-i18n="mission_title">Notre mission et notre vision</h2>
         <p class="section-subtitle" data-i18n="mission_subtitle">Ancrée à Mont-Amba, notre ASBL agit pour le développement des communautés. Nos programmes sont ouverts aux habitants de tous les districts, sans distinction de lieu de résidence.</p>
-        
+
         <div class="pillars-grid">
             <div class="pillar-card">
                 <div class="icon-box"><i class="fas fa-handshake"></i></div>
@@ -694,7 +701,7 @@
     <section id="actions">
         <h2 class="section-title" data-i18n="actions_title">Nos actions sur le terrain</h2>
         <p class="section-subtitle" data-i18n="actions_subtitle">Nous traduisons nos valeurs par des interventions directes face aux urgences du quotidien kinois :</p>
-        
+
         <div class="actions-grid">
             <div class="action-card">
                 <div class="icon-box"><i class="fas fa-broom"></i></div>
@@ -757,7 +764,7 @@
             <p style="font-size: 1.1rem; margin-bottom: 2rem;" data-i18n="event_desc">Le Centre de Formation Professionnelle et de Métiers - ASBL Fraternité Mont Amba Bomoko a le plaisir de vous annoncer sa première cérémonie de remise des diplômes.</p>
             <p><strong data-i18n="event_date">Date et heure à confirmer</strong></p>
             <p><strong data-i18n="event_location">Lieu : Pavillon 22, enceinte FIKIN, Kinshasa</strong></p>
-            
+
             <p style="text-align:center">La date définitive sera annoncée prochainement.</p>
         </div>
     <p style="text-align:center"><a href="graduation.html" data-i18n="event_details">Voir l’annonce et la partager</a></p><div class="share-tools" data-share="event">
@@ -778,7 +785,7 @@
     <section id="faq" style="background-color: white;">
         <h2 class="section-title" data-i18n="faq_title">Foire aux questions</h2>
         <p class="section-subtitle" data-i18n="faq_subtitle">Tout ce que vous devez savoir avant de nous rejoindre.</p>
-        
+
         <div class="faq-container">
             <div class="faq-item">
                 <div class="faq-question" onclick="toggleFaq(this)">
@@ -833,7 +840,7 @@
     <section id="register" class="registration-section">
         <h2 class="section-title" data-i18n="reg_title">Rejoignez le mouvement !</h2>
         <p style="text-align: center; margin-bottom: 2rem;" data-i18n="reg_subtitle">Que vous soyez habitant du Mont-Amba, partenaire de développement, ou simple citoyen désireux d'apporter votre pierre à l'édifice, votre place est à nos côtés.</p>
-        
+
         <div class="form-container">
             <p data-i18n="form_notice" style="margin-bottom:1rem">Ce formulaire prépare votre demande d’inscription à une formation gratuite ou votre autre demande. Dans WhatsApp, appuyez sur « Envoyer ». Le secrétariat vous contactera pour assurer le suivi de votre demande.</p>
             <form id="whatsappForm" onsubmit="sendToWhatsApp(event)">
@@ -888,7 +895,7 @@
     <footer>
         <p>&copy; 2026 ASBL FRATERNITÉ MONT-AMBA BOMOKO. Tous droits réservés.</p>
         <p>Président: Hardy Luka Ngoy</p>
-        
+
         <p>Inscriptions : <a style="color:inherit" href="https://wa.me/243814831081">+243 814 831 081</a></p>
         <p>WhatsApp : <a style="color:inherit" href="https://wa.me/243848415799">+243 84 84 15 799</a> · <a style="color:inherit" href="https://wa.me/243896689871">+243 89 66 89 871</a></p>
         <p><a style="color:inherit" href="mailto:info@framaboasbl.org">info@framaboasbl.org</a></p>
@@ -908,6 +915,7 @@
     <script>
         const translations = {
             fr: {
+                festival_details: "Découvrir le festival et partager l’annonce",
                 festival_intro: "Les 2 et 3 janvier 2027 — Couloir Banunu / Mboloko. Référence : terrain de Jehovah Mboloko.",
                 festival_booking: "Stands disponibles — réservation obligatoire. Renseignements et réservations :",
                 festival_poster: "Voir l’affiche en grand",
@@ -978,6 +986,7 @@
                 prog_plomberie: "Apprenez à installer, entretenir et réparer les équipements de plomberie.",
             },
             ln: {
+                festival_details: "Tala festival mpe kabola nsango",
                 festival_intro: "Mikolo ya 2 mpe 3 ya sanza ya yambo 2027 — Couloir Banunu / Mboloko. Pene na terrain ya Jehovah Mboloko.",
                 festival_booking: "Bisika ya kotɛka ezali — esengeli kobombisa esika liboso. Mpo na koyeba makambo mpe kobombisa esika :",
                 festival_poster: "Tala affiche na monene",
@@ -1050,7 +1059,7 @@
         };
 
 
-const shareSections = {"event": {"url": "https://framaboasbl.org/graduation.html", "title": "Première collation — Fraternité Mont-Amba Bomoko", "text": "Date et heure à confirmer — Pavillon 22, enceinte FIKIN, Kinshasa."}, "programs": {"url": "https://framaboasbl.org/#programs", "title": "Formations — Fraternité Mont-Amba Bomoko", "text": "Découvrez nos formations professionnelles à Kinshasa."}, "register": {"url": "https://framaboasbl.org/#register", "title": "Rejoignez Fraternité Mont-Amba Bomoko", "text": "Envoyez votre demande de formation, de bénévolat ou de partenariat via WhatsApp."}};
+const shareSections = {"festival": {"url": "https://framaboasbl.org/festival.html", "title": "Festival Kata Fumbwa — 2 et 3 janvier 2027", "text": "Rendez-vous au couloir Banunu / Mboloko. Réf. : terrain de Jehovah Mboloko. Stands disponibles sur réservation."}, "event": {"url": "https://framaboasbl.org/graduation.html", "title": "Première collation — Fraternité Mont-Amba Bomoko", "text": "Date et heure à confirmer — Pavillon 22, enceinte FIKIN, Kinshasa."}, "programs": {"url": "https://framaboasbl.org/#programs", "title": "Formations — Fraternité Mont-Amba Bomoko", "text": "Découvrez nos formations professionnelles à Kinshasa."}, "register": {"url": "https://framaboasbl.org/#register", "title": "Rejoignez Fraternité Mont-Amba Bomoko", "text": "Envoyez votre demande de formation, de bénévolat ou de partenariat via WhatsApp."}};
 function shareStatus(key, fr, ln) {document.getElementById('share-status-'+key).textContent=currentLang==='ln'?ln:fr;}
 async function copySection(key) {
  const item=shareSections[key]; if(!item)return;
@@ -1093,7 +1102,7 @@ async function shareSection(key) {
             currentLang = currentLang === 'fr' ? 'ln' : 'fr';
             document.documentElement.lang = currentLang;
             const elements = document.querySelectorAll('[data-i18n]');
-            
+
             elements.forEach(element => {
                 const key = element.getAttribute('data-i18n');
                 if (translations[currentLang][key]) {

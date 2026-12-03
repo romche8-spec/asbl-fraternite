@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Festival Kata Fumbwa — 2 et 3 janvier 2027 | Fraternité Mont-Amba Bomoko</title>
+<meta name="description" content="Festival Kata Fumbwa, les 2 et 3 janvier 2027, au couloir Banunu / Mboloko. Musique, comédie, sport et jeux. Stands sur réservation.">
+<link rel="canonical" href="https://framaboasbl.org/festival.html">
+<link rel="icon" href="logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CD">
+<meta property="og:site_name" content="Fraternité Mont-Amba Bomoko">
+<meta property="og:title" content="Festival Kata Fumbwa — 2 et 3 janvier 2027">
+<meta property="og:description" content="Couloir Banunu / Mboloko — Réf. : terrain de Jehovah Mboloko. Stands disponibles sur réservation.">
+<meta property="og:url" content="https://framaboasbl.org/festival.html">
+<meta property="og:image" content="https://framaboasbl.org/festival-kata-fumbwa.jpg">
+<meta property="og:image:secure_url" content="https://framaboasbl.org/festival-kata-fumbwa.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1022">
+<meta property="og:image:height" content="1539">
+<meta property="og:image:alt" content="Affiche du Festival Kata Fumbwa, les 2 et 3 janvier 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Festival Kata Fumbwa — 2 et 3 janvier 2027">
+<meta name="twitter:description" content="Couloir Banunu / Mboloko. Stands disponibles sur réservation.">
+<meta name="twitter:image" content="https://framaboasbl.org/festival-kata-fumbwa.jpg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#132e58;font:1rem/1.6 system-ui,sans-serif}header,main,footer{max-width:850px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:16px}a{color:#073fa0}button,.button{font:inherit;display:inline-block;padding:12px 20px;border:1px solid #174692;border-radius:9px;background:#fff;color:#12386e;cursor:pointer;text-decoration:none}button:first-child{background:#133f95;color:white}button:focus-visible,a:focus-visible{outline:3px solid #e5aa00;outline-offset:4px}main{text-align:center;background:white;border-radius:18px}h1{line-height:1.2;font-size:clamp(2rem,5vw,3rem)}.poster{display:block;width:100%;max-width:620px;height:auto;margin:24px auto;border-radius:12px}.tools{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:24px}#status{min-height:1.6em}#manual{overflow-wrap:anywhere}footer{text-align:center}header img{width:60px;height:60px;object-fit:contain}@media(max-width:600px){header,main,footer{padding:18px}main{border-radius:0}}
+</style>
+</head>
+<body>
+<header><a href="index.html"><img src="logo.png" alt="Fraternité Mont-Amba Bomoko"></a><a href="index.html" data-fr="Accueil" data-ln="Ebandeli">Accueil</a><button type="button" id="language">Lingala / FR</button></header>
+<main>
+<h1>Festival Kata Fumbwa</h1>
+<p data-fr="Les 2 et 3 janvier 2027" data-ln="Mikolo ya 2 mpe 3 ya sanza ya yambo 2027">Les 2 et 3 janvier 2027</p>
+<p data-fr="Couloir Banunu / Mboloko — Réf. : terrain de Jehovah Mboloko." data-ln="Couloir Banunu / Mboloko — Pene na terrain ya Jehovah Mboloko.">Couloir Banunu / Mboloko — Réf. : terrain de Jehovah Mboloko.</p>
+<div class="tools"><button type="button" id="share" data-fr="Partager…" data-ln="Kabola…">Partager…</button><button type="button" id="copy" data-fr="Copier le lien" data-ln="Kopiá lien">Copier le lien</button></div>
+<p id="status" role="status" aria-live="polite"></p><p id="manual" hidden><a href="https://framaboasbl.org/festival.html">https://framaboasbl.org/festival.html</a></p>
+<a href="festival-kata-fumbwa.jpg"><img class="poster" src="festival-kata-fumbwa.jpg" width="1022" height="1539" alt="Affiche du Festival Kata Fumbwa, les 2 et 3 janvier 2027"></a>
+<p data-fr="Stands disponibles — réservation obligatoire." data-ln="Bisika ya kotɛka ezali — esengeli kobombisa esika liboso.">Stands disponibles — réservation obligatoire.</p>
+<p><a href="https://wa.me/243896689871" target="_blank" rel="noopener noreferrer">+243 896 689 871</a> · <a href="https://wa.me/243999151668" target="_blank" rel="noopener noreferrer">+243 999 151 668</a></p>
+</main>
+<footer><a href="https://framaboasbl.org/">www.framaboasbl.org</a><p>ASBL Fraternité Mont-Amba Bomoko</p></footer>
+<script>
+const announcement = {"url": "https://framaboasbl.org/festival.html", "title": "Festival Kata Fumbwa — 2 et 3 janvier 2027", "text": "Rendez-vous au couloir Banunu / Mboloko. Réf. : terrain de Jehovah Mboloko. Stands disponibles sur réservation."};
+let language='fr';
+const status=document.getElementById('status');
+async function copyLink(){
+ try{await navigator.clipboard.writeText(announcement.url);document.getElementById('manual').hidden=true;status.textContent=language==='fr'?'Lien copié !':'Lien ekopiamí !';}
+ catch{document.getElementById('manual').hidden=false;status.textContent=language==='fr'?'Copiez le lien ci-dessous :':'Kopiá lien oyo :';}
+}
+document.getElementById('copy').addEventListener('click',copyLink);
+document.getElementById('share').addEventListener('click',async()=>{
+ if(!navigator.share){await copyLink();return;}
+ try{await navigator.share(announcement);}catch(error){if(error.name!=='AbortError')await copyLink();}
+});
+document.getElementById('language').addEventListener('click',()=>{
+ language=language==='fr'?'ln':'fr';document.documentElement.lang=language;
+ document.querySelectorAll('[data-fr]').forEach(el=>el.textContent=el.dataset[language]);
+ document.getElementById('language').textContent=language==='fr'?'Lingala / FR':'Français / LN';status.textContent='';
+});
+</script>
+</body>
+</html>
